@@ -1,4 +1,5 @@
 Welcome to the my-first-repo wiki!
+*Copied content for studying activities*
 
 # surfreport/{beachId}
 
